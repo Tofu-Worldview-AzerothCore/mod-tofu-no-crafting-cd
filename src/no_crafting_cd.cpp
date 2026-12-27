@@ -1,5 +1,5 @@
 /*
- * wow-tofuworld-no-crafting-cd
+ * mod-tofu-no-crafting-cd
  *
  * Profession craft cooldowns are removed on the server by this module's SQL (data/sql/db-world/updates), which sets RecoveryTime and CategoryRecoveryTime to 0 in spell_cooldown_overrides.
  * The 3.3.5a client still starts the cooldown from its own Spell.dbc when it sees the cast (SMSG_SPELL_GO), so the button greys out until relog even though the server allows the craft.

@@ -1,7 +1,7 @@
 [worldserver]
 
 ###################################################################################################
-# wow-tofuworld-no-crafting-cd
+# mod-tofu-no-crafting-cd
 #
 # The cooldown removal itself is the module's SQL (spell_cooldown_overrides), applied by the worldserver's updater.
 # These keys control the client cooldown clearing and the login message.
